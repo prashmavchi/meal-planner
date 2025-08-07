@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthy Indian Meal Planner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div class="logo-section">
+                    <span class="logo-icon">🍽️</span>
+                    <div>
+                        <h1>Healthy Indian Meal Planner</h1>
+                        <p class="subtitle">Nutritious meals for growing children</p>
+                    </div>
+                </div>
+                <div class="controls-section">
+                    <span style="font-size: 14px; opacity: 0.9;">🌟 For a healthy lifestyle</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="controls">
+                <div class="controls-grid">
+                    <div class="control-group">
+                        <label for="includeNonVeg">Include Non-Vegetarian Options</label>
+                        <input type="checkbox" id="includeNonVeg" checked class="toggle">
+                    </div>
+                    <div class="control-group">
+                        <button id="generateWeeklyPlan" class="btn">✨ Generate Weekly Plan</button>
+                        <button id="refreshPlan" class="btn secondary">🔄 Refresh Plan</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nutrition-tips">
+                <h3>🥗 Nutrition Tips for Growing Children</h3>
+                <p>This meal planner focuses on balanced nutrition with authentic Indian cuisine from various regions. Weekday dinners may include protein-rich non-vegetarian options, while weekends offer more variety for lunch and dinner. All meals are designed to support healthy growth and weight management.</p>
+            </div>
+
+            <div class="meal-planner">
+                <div class="week-grid" id="weekGrid">
+                    <!-- Days will be populated by JavaScript -->
+                </div>
+            </div>
+        </main>
+
+        <!-- Recipe Modal -->
+        <div class="recipe-modal" id="recipeDetails">
+            <div class="recipe-content">
+                <div class="recipe-header">
+                    <h2 class="recipe-title" id="recipeTitle"></h2>
+                    <button class="close-btn" id="closeRecipe">&times;</button>
+                </div>
+                <div class="recipe-body">
+                    <div class="recipe-section">
+                        <h4>🛒 Ingredients</h4>
+                        <ul id="ingredientsList"></ul>
+                    </div>
+                    <div class="recipe-section">
+                        <h4>👩‍� Instructions</h4>
+                        <ul id="instructionsList"></ul>
+                    </div>
+                    <div class="recipe-section">
+                        <h4>� Nutritional Benefits</h4>
+                        <div class="nutrition-info" id="nutritionInfo"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+                <div class="recipe-content">
+                    <div class="ingredients">
+                        <h4>Ingredients:</h4>
+                        <ul id="ingredientsList"></ul>
+                    </div>
+                    <div class="instructions">
+                        <h4>Instructions:</h4>
+                        <ol id="instructionsList"></ol>
+                    </div>
+                    <div class="nutrition-info">
+                        <h4>Nutrition Benefits:</h4>
+                        <p id="nutritionInfo"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
